@@ -1,0 +1,4 @@
+THDG-DGJH-0-null-1520-0.0-null-null-F-0.0-false
+DFG,XC,0,null,2345,0.0,null,null,F,0.0,false
+SDF,SDG,0,null,1234,0.0,null,null,F,0.0,false
+TYJ,GFN,0,null,54,0.0,null,null,F,0.0,false
